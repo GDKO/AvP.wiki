@@ -10,7 +10,7 @@ Decide on the taxonomic group of interest (TOI) and the taxonomic groups to excl
     ```
     - Diamond against other database
     ```
-    diamond blastp -q [proteins.fa] -d [db.dmnd] --evalue 1e-5 --max-target-seqs 500 --outfmt 6 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore staxids --out [diamond.out]
+    diamond blastp -q [proteins.fa] -d [db.fasta.dmnd] --evalue 1e-5 --max-target-seqs 500 --outfmt 6 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore staxids --out [diamond.out]
     ```
 2. Create ```groups.yaml``` file
     ```
