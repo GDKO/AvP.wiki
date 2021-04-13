@@ -35,7 +35,7 @@ diamond makedb --in uniprot_sprot.fasta.gz --taxonmap sp.taxids --db uniprot_spr
 Download [Uniref90](https://www.uniprot.org/downloads)
 ```
 #Rename headers with sed
-sed 's/>/Uniref90|/' <(zcat uniref90.fasta.gz) | gzip > uniref90.fasta.fixed.gz
+sed 's/>/>Uniref90|/' <(zcat uniref90.fasta.gz) | gzip > uniref90.fasta.fixed.gz
 
 #Create taxid file with acc2taxid.py
 acc2taxid.py -i uniref90.fasta.fixed.gz -m uniref > un.taxids
