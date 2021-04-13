@@ -35,7 +35,8 @@ A copy of NR should be present in the system. See here on [how to download NR](h
 - Create Diamond db
   - ```diamond makedb --in uniref90.fasta.fixed.gz --taxonmap un.taxids --db uniref90.fasta.dmnd --taxonnodes taxdump/nodes.dmp --taxonnames taxdump/names.dmp```
 ### Custom databases
-- Fasta headers should be in the following format ```>DB|Accession TaxID=Number (ex. >Uniref90|Q6GZX3 TaxID=654924)```
+- Fasta headers should be in the following format 
+  - ```>DB|Accession TaxID=Number (ex. >Uniref90|Q6GZX3 TaxID=654924)```
 - Create taxid file with acc2taxid.py
   - ```acc2taxid.py -i [custom DB] -m uniref > db.taxids```
 - Create Diamond db
