@@ -40,4 +40,4 @@ A copy of NR should be present in the system. See here on [how to download NR](h
 - Create taxid file with acc2taxid.py
   - ```acc2taxid.py -i [custom DB] -m uniref > db.taxids```
 - Create Diamond db
-  - ```diamond makedb --in [custom DB]  --taxonmap un.taxids --db db.fasta.dmnd --taxonnodes taxdump/nodes.dmp --taxonnames taxdump/names.dmp```
+  - ```diamond makedb --in [custom DB]  --taxonmap db.taxids --db db.fasta.dmnd --taxonnodes taxdump/nodes.dmp --taxonnames taxdump/names.dmp```
