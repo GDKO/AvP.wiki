@@ -1,6 +1,6 @@
 
-## Installation
-### Create environment with conda
+# Installation
+## Create environment with conda
 - Conda
  - ```conda create --name avp python=3```
  - ```conda activate avp```
@@ -10,14 +10,13 @@
   - ```pip install numpy networkx pyyaml ete3 six biopython docopt pybedtools```
 - The first time you run any program it will create a database for nodes and names from the NCBI
 
-### Databases
+# Databases
+We recommend using BLAST with NR and Diamond with other databases.
+## NR
+A copy of NR should be present in the system. See here on [how to download NR](https://www.ncbi.nlm.nih.gov/books/NBK537770/).
 
-#### Using NR
-- ~~Alieness server route~~
-- Alternate route
-  - Run BLAST
-    - ```blastp -query [proteins.fasta] -db [nr] -seg no -evalue 1e-5 -outfmt '6 std staxids' -out [blast.out]```
-
+## Other databases
+### Swissprot
 #### Make a diamond database from swissprot
 - Install diamond from (https://github.com/bbuchfink/diamond/releases)
 - Download swissport.gz database (ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/)
