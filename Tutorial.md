@@ -7,11 +7,11 @@ Decide on the taxonomic group of interest (TOI) and the taxonomic groups to excl
 blastp -query [proteins.fa] -db nr -outfmt 6 -seg no -evalue 1e-5 -out [blast.out]
  ```
 2. Create ```groups.yaml``` file (a sample file can be found under ```AvP/depot/```)
-See [groups.yaml](https://github.com/GDKO/AvP/wiki/Config-files#groups.yaml)
+See [groups.yaml](https://github.com/GDKO/AvP/wiki/Config-files#groupsyaml)
 3.  AI features file
 Use [Alienness](http://alienness.sophia.inra.fr/) webserver
 4. Create ```config.yaml``` file (a sample file can be found under ```AvP/depot/```)
-See [config.yaml](https://github.com/GDKO/AvP/wiki/Config-files#config.yaml)
+See [config.yaml](https://github.com/GDKO/AvP/wiki/Config-files#configyaml)
 ### Using other databases
 1.  Similarity file
 ```
