@@ -1,5 +1,5 @@
 # Config files
-## Groups.yaml
+## groups.yaml
 - Create taxonomic groups groups.yaml
   - ```TOI``` is for which is the target of the HGT
   - ```EGP``` is for which taxonomic groups to exclude from calculations
@@ -12,7 +12,7 @@ TOI:
 EGP:
  6300: Tylenchida
 ```
-## Config.yaml
+## config.yaml
 - The config yaml file should be filled with the database paths. The file also contains parameters that can be changed.
 
 ```
