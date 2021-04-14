@@ -1,0 +1,51 @@
+# Config files
+## Groups.yaml
+- Create taxonomic groups groups.yaml
+  - ```TOI``` is for which is the target of the HGT
+  - ```EGP``` is for which taxonomic groups to exclude from calculations
+- In the following example we have proteins from the nematode _Meloidogyne incognita_ and we want to find HGTs from Non Metazoa species to our species. For that we set ```TOI``` to Metazoa and ```EGP``` to the suborder Tylenchida which our species belongs to, to allow for HGTs that may be present also in other Tylenchida species
+
+```
+---
+TOI:
+ 33208: Metazoa
+EGP:
+ 6300: Tylenchida
+```
+## Config.yaml
+- The config yaml file should be filled with the database paths. The file also contains parameters that can be changed.
+
+```
+---
+max_threads: 4
+
+# DB path
+nr_db_path: [nr]
+sp_fasta_path: [uniprot_sprot.fasta]
+
+## Algorithm options
+# prepare
+ai_cutoff: 0
+percent_identity: 100
+cutoffextend: 20    # when toi hit is found, we take this hit + n hits
+trimal: false
+min_num_hits: 4   # select queries with at least that many blast hits
+percentage_similar_hits: 0.7  # group queries based on this
+mode: sp    # use nr for nr database, use sp for swissprot database
+# detect, clasify, evaluate
+fastml: true  # Use fasttree instead of IQTree
+node_support: 0  # nodes below that number will collapse
+complex_per_toi: 20   # if H/(H+T) smaller than this then node is considered T
+complex_per_hgt: 80   # if H/(H+T) greater than this then node is considered H
+complex_per_node: 90  # if node contains percent number of this category, it is assigned
+
+# Program specific options
+mafft_options: '--anysymbol --auto'
+trimal_options: '-automated1'
+
+#IQ-Tree
+iqmodel: '-mset WAG,LG,JTT -AICc -mrate E,I,G,R'
+ufbootstrap: 1000
+iq_threads: 4
+
+```
