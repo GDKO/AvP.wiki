@@ -1,7 +1,6 @@
-# Tutorial
-## Prepare Input files
+# Prepare Input files
 Decide on the taxonomic group of interest (TOI) and the taxonomic groups to exclude (EGP). For example if we want to find non Metazoan origin of proteins in plant parasitic nematodes of the genus _Meloidogyne_ (suborder Tylenchina taxid=6300) we set TOI to 33208 (Metazoa) and EGP to 6300.
-### Using NR
+## Using NR
 1.  Similarity file
  ```
 blastp -query [proteins.fa] -db nr -outfmt 6 -seg no -evalue 1e-5 -out [blast.out]
@@ -12,7 +11,8 @@ blastp -query [proteins.fa] -db nr -outfmt 6 -seg no -evalue 1e-5 -out [blast.ou
 - Use [Alienness](http://alienness.sophia.inra.fr/) webserver (the file needed is called ```*_Alieness_FEATURES.xls```)
 4. Create ```config.yaml``` file (a sample file can be found under ```AvP/depot/```)
 - See [config.yaml](https://github.com/GDKO/AvP/wiki/Config-files#configyaml)
-### Using other databases
+
+## Using other databases
 1.  Similarity file
 ```
 diamond blastp -q [proteins.fa] -d [db.fasta.dmnd] --evalue 1e-5 --max-target-seqs 500 --outfmt 6 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore staxids --out [diamond.out]
