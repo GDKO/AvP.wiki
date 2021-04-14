@@ -7,22 +7,22 @@ Decide on the taxonomic group of interest (TOI) and the taxonomic groups to excl
 blastp -query [proteins.fa] -db nr -outfmt 6 -seg no -evalue 1e-5 -out [blast.out]
  ```
 2. Create ```groups.yaml``` file (a sample file can be found under ```AvP/depot/```)
-See [groups.yaml](https://github.com/GDKO/AvP/wiki/Config-files#groupsyaml)
+- See [groups.yaml](https://github.com/GDKO/AvP/wiki/Config-files#groupsyaml)
 3.  AI features file
-Use [Alienness](http://alienness.sophia.inra.fr/) webserver
+- Use [Alienness](http://alienness.sophia.inra.fr/) webserver (the file will be called ```*_Alieness_FEATURES.xls```)
 4. Create ```config.yaml``` file (a sample file can be found under ```AvP/depot/```)
-See [config.yaml](https://github.com/GDKO/AvP/wiki/Config-files#configyaml)
+- See [config.yaml](https://github.com/GDKO/AvP/wiki/Config-files#configyaml)
 ### Using other databases
 1.  Similarity file
 ```
 diamond blastp -q [proteins.fa] -d [db.fasta.dmnd] --evalue 1e-5 --max-target-seqs 500 --outfmt 6 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore staxids --out [diamond.out]
 ```
 2. Create ```groups.yaml``` file (a sample file can be found under ```AvP/depot/```)
-See [groups.yaml](https://github.com/GDKO/AvP/wiki/Config-files#groups.yaml)
+- See [groups.yaml](https://github.com/GDKO/AvP/wiki/Config-files#groups.yaml)
 3.  AI features file
-Use ```calculate_ai.py```. It will create a file called *_ai.out
+- Use ```calculate_ai.py```. It will create a file called ```*_ai.out```
 ```
 calculate_ai.py -i [diamond.out] -x groups.yaml
 ```
 4. Create ```config.yaml``` file (a sample file can be found under ```AvP/depot/```)
-See [config.yaml](https://github.com/GDKO/AvP/wiki/Config-files#config.yaml)
+- See [config.yaml](https://github.com/GDKO/AvP/wiki/Config-files#config.yaml)
