@@ -19,3 +19,5 @@ calculate_ai.py -i [similarity.out] -x groups.yaml
 - else, use [Alienness](http://alienness.sophia.inra.fr/) webserver (the file needed is called ```*_Alieness_FEATURES.xls```) (**only works for NR**)
 4. Create ```config.yaml``` file (a sample file can be found under ```AvP/depot/```)
 - See [config.yaml](https://github.com/GDKO/AvP/wiki/Config-files#configyaml)
+
+**[!]** Currently, AvP selects genes based on ai_cutoff inside ```config.yaml```. If you want to select genes based on different criteria you can create a subset of ```*_ai.out``` and set ```ai_cutoff=-500```. This will select all the genes present.
