@@ -12,7 +12,7 @@ diamond blastp -q [proteins.fa] -d [db.fasta.dmnd] --evalue 1e-5 --max-target-se
 2. Create ```groups.yaml``` file (a sample file can be found under ```AvP/depot/```)
 - See [groups.yaml](https://github.com/GDKO/AvP/wiki/Config-files#groupsyaml)
 3.  AI features file (2 choises)
-- If you want to use the AHS metric or hgt_local_score or both, use ```calculate_ai.py```. It will create a file called ```*_ai.out``` ([described below](https://github.com/GDKO/AvP/wiki/Prepare-input-files#File-ai_out))
+- If you want to use the AHS metric or hgt_local_score or both, use ```calculate_ai.py```. It will create a file called ```*_ai.out``` ([described below](https://github.com/GDKO/AvP/wiki/Prepare-input-files#Output-of-calculate_ai.py))
 ```
 calculate_ai.py -i [similarity.out] -x groups.yaml
 ```
@@ -22,4 +22,4 @@ calculate_ai.py -i [similarity.out] -x groups.yaml
 
 **[!]** Currently, AvP selects genes based on ai_cutoff inside ```config.yaml```. If you want to select genes based on different criteria you can create a subset of ```*_ai.out``` and set ```ai_cutoff=-500```. This will select all the genes present.
 
-# File-ai_out
+## Output of calculate_ai.py
