@@ -17,7 +17,6 @@ EGP:
 
 ```
 ---
----
 max_threads: 4
 
 # DB path
