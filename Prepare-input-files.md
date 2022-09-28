@@ -23,7 +23,7 @@ calculate_ai.py -i [similarity.out] -x groups.yaml
 **[!]** Currently, AvP selects genes based on ai_cutoff inside ```config.yaml```. If you want to select genes based on different criteria you can create a subset of ```*_ai.out``` and set ```ai_cutoff=-500```. This will select all the genes present.
 
 ## Output of calculate_ai
-```calculate_ai.py``` produces the tab-delomited file ```*_ai.out```.
+```calculate_ai.py``` produces the tab-delimited file ```*_ai.out```.
 
 | Column| Description | 
 |------|-------------|
