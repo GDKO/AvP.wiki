@@ -7,8 +7,12 @@ blastp -query [proteins.fa] -db nr -outfmt 6 -seg no -evalue 1e-5 -out [blast.ou
  ```
 2. Create ```groups.yaml``` file (a sample file can be found under ```AvP/depot/```)
 - See [groups.yaml](https://github.com/GDKO/AvP/wiki/Config-files#groupsyaml)
-3.  AI features file
-- Use [Alienness](http://alienness.sophia.inra.fr/) webserver (the file needed is called ```*_Alieness_FEATURES.xls```)
+3.  AI features file (2 choises)
+- If you want to use the AHS metric or hgt_local_score or both, use ```calculate_ai.py```. It will create a file called ```*_ai.out```
+```
+calculate_ai.py -i [diamond.out] -x groups.yaml
+```
+- else, use [Alienness](http://alienness.sophia.inra.fr/) webserver (the file needed is called ```*_Alieness_FEATURES.xls```)
 4. Create ```config.yaml``` file (a sample file can be found under ```AvP/depot/```)
 - See [config.yaml](https://github.com/GDKO/AvP/wiki/Config-files#configyaml)
 
