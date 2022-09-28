@@ -1,32 +1,21 @@
 # Prepare Input files
 Decide on the taxonomic group of interest (TOI) and the taxonomic groups to exclude (EGP). For example if we want to find non Metazoan origin of proteins in plant parasitic nematodes of the genus _Meloidogyne_ (suborder Tylenchina taxid=6300) we set TOI to 33208 (Metazoa) and EGP to 6300.
-## Using NR
 1.  Similarity file
+- Using NR
  ```
-blastp -query [proteins.fa] -db nr -outfmt 6 -seg no -evalue 1e-5 -out [blast.out]
+blastp -query [proteins.fa] -db nr -outfmt 6 -seg no -evalue 1e-5 -out [similarity.out]
  ```
+- Using other databases
+```
+diamond blastp -q [proteins.fa] -d [db.fasta.dmnd] --evalue 1e-5 --max-target-seqs 500 --outfmt 6 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore staxids --out [similarity.out]
+```
 2. Create ```groups.yaml``` file (a sample file can be found under ```AvP/depot/```)
 - See [groups.yaml](https://github.com/GDKO/AvP/wiki/Config-files#groupsyaml)
 3.  AI features file (2 choises)
 - If you want to use the AHS metric or hgt_local_score or both, use ```calculate_ai.py```. It will create a file called ```*_ai.out```
 ```
-calculate_ai.py -i [blast.out] -x groups.yaml
+calculate_ai.py -i [similarity.out] -x groups.yaml
 ```
-- else, use [Alienness](http://alienness.sophia.inra.fr/) webserver (the file needed is called ```*_Alieness_FEATURES.xls```)
+- else, use [Alienness](http://alienness.sophia.inra.fr/) webserver (the file needed is called ```*_Alieness_FEATURES.xls```) (**only works for NR**)
 4. Create ```config.yaml``` file (a sample file can be found under ```AvP/depot/```)
 - See [config.yaml](https://github.com/GDKO/AvP/wiki/Config-files#configyaml)
-
-## Using other databases
-1.  Similarity file
-```
-diamond blastp -q [proteins.fa] -d [db.fasta.dmnd] --evalue 1e-5 --max-target-seqs 500 --outfmt 6 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore staxids --out [diamond.out]
-```
-2. Create ```groups.yaml``` file (a sample file can be found under ```AvP/depot/```)
-- See [groups.yaml](https://github.com/GDKO/AvP/wiki/Config-files#groups.yaml)
-3.  AI features file
-- Use ```calculate_ai.py```. It will create a file called ```*_ai.out```
-```
-calculate_ai.py -i [diamond.out] -x groups.yaml
-```
-4. Create ```config.yaml``` file (a sample file can be found under ```AvP/depot/```)
-- See [config.yaml](https://github.com/GDKO/AvP/wiki/Config-files#config.yaml)
