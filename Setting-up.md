@@ -13,7 +13,7 @@ pip install numpy networkx pyyaml ete3 six biopython docopt pybedtools
 ```
 **[!]** Sometimes conda install an old version of diamond v0.9.xx, if that is the case remove the package and get the [binary](https://github.com/bbuchfink/diamond).
 
-**[!]**The first time you run the program it will create a database for nodes and names from the NCBI
+**[!]** The first time you run the program it will create a database for nodes and names from the NCBI
 
 # Databases
 We recommend using BLAST with NR and Diamond with other databases.
