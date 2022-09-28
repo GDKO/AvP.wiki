@@ -20,7 +20,7 @@ A copy of NR should be present in the system. See here on [how to download NR](h
 
 ## Other databases
 - Install diamond from (https://github.com/bbuchfink/diamond/releases)
-- Download [taxdump](ftp://ftp.ncbi.nlm.nih.gov/pub/taxonomy/) from NCBI 
+- Download [taxdump](https://ftp.ncbi.nlm.nih.gov/pub/taxonomy/) from NCBI 
 ```
 mkdir taxdump
 tar xvf taxdump.tar.gz -C taxdump
