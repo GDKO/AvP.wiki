@@ -1,4 +1,4 @@
-#Run AvP classify
+# Run AvP classify
 
 1. Create ```classification.txt``` file (a sample file for non Metazoan to Metazoan HGTS can be found under ```AvP/depot/```)
   - See [classification.txt](https://github.com/GDKO/AvP/wiki/Config-files#classificationtxt)
