@@ -26,7 +26,7 @@ mkdir taxdump
 tar xvf taxdump.tar.gz -C taxdump
 ```
 ### Swissprot
-Download [SwissProt](ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/)
+Download [SwissProt](https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/)
 ```
 #Create taxid file with acc2taxid.py
 acc2taxid.py -i uniprot_sprot.fasta.gz -m swissprot > sp.taxids
