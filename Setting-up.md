@@ -11,7 +11,7 @@ conda install -c bioconda mafft blast=2.9.0 trimal fasttree iqtree diamond
 # Install Python libraries
 pip install numpy networkx pyyaml ete3 six biopython docopt pybedtools
 ```
-**[!]** Sometimes conda installs an old version of diamond v0.9.xx, if it happens remove diamond from conda and get the [binary](https://github.com/bbuchfink/diamond).
+**[!]** Sometimes conda installs an old version of diamond v0.9.xx, if this happens remove diamond from conda and get the [binary](https://github.com/bbuchfink/diamond).
 
 **[!]** The first time you run the program it will create a database for nodes and names from the NCBI
 
