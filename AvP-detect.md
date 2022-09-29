@@ -12,16 +12,15 @@ avp detect -i [output_dir]/mafftgroups/ -o [output_dir] -g [output_dir]/groups.t
   - ```fasttree_tree_results.txt``` shows the result for each protein
 
 ## Output files
-- ```fasttree_tree_results.txt```
-  - It is a tsv file with no header with the following format
+- ```fasttree_tree_results.txt``` is a tsv file with no header with the following format
 
     |result|alignment_file|tree_file|protein_name|
     |----------|-------------|------|---|
 
-  - The result can be one of the following
-    - HGT-NT: There weren't any TOI proteins and thus the protein is a de facto HGT
-    - HGT: The phylogenetic tree supports the HGT hypothesis
-    - NO-OT: Only TOI proteins were present
-    - NO: The phylogenetic tree doesn't support the HGT hypothesis
-    - COMPLEX: The topology of the phylogenetic tree couldn't give definitive results
-    - UNKNOWN: The proteins in the tree are of unknown origin
+- The result can be one of the following
+  - HGT-NT: There weren't any TOI proteins and thus the protein is a de facto HGT
+  - HGT: The phylogenetic tree supports the HGT hypothesis
+  - NO-OT: Only TOI proteins were present
+  - NO: The phylogenetic tree doesn't support the HGT hypothesis
+  - COMPLEX: The topology of the phylogenetic tree couldn't give definitive results
+  - UNKNOWN: The proteins in the tree are of unknown origin
