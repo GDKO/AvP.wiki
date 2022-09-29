@@ -9,7 +9,7 @@ hgt_local_score.py -f [gff_file|bed_file] -a [ai.out] -t [output_dir]/fasttree_t
 |scaffold | source | mRNA | start | end | score | strand | frame | ID=transcript;Parent=gene |
 |--|--|--|--|--|--|--|--|--|
 
-- Bed file (```-m 1```) has to be in the following format
+- Bed file (```-m 1```) has to be in the following format for only the mRNAs
 
 |scaffold | start | end | transcript |
 |--|--|--|--|
