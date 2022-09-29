@@ -17,8 +17,7 @@ hgt_local_score.py -f [gff_file|bed_file] -a [ai.out] -t [output_dir]/fasttree_t
 - The following file will be created inside output dir ```*prox.txt```
 
 ## Output file
-- ```*prox.txt```
-  - It is a tsv file with no header with the following format
+- ```*prox.txt``` is a tsv file with no header with the following format
 
 |result|alignment_file|tree_file|protein_name| HGT string | score |
 |----------|-------------|------|---|--- |---|
