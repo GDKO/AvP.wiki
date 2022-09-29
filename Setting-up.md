@@ -15,6 +15,12 @@ pip install numpy networkx pyyaml ete3 six biopython docopt pybedtools
 
 **[!]** The first time you run the program it will create a database for nodes and names from the NCBI
 
+# Clone github repo
+
+```
+git clone https://github.com/GDKO/AvP.git
+```
+
 # Databases
 We recommend using BLAST with NR and Diamond with other databases.
 ## NR
