@@ -1,13 +1,13 @@
 # Config files
 ## groups.yaml
 - Create taxonomic groups groups.yaml
-  - ```TOI``` is for which is the target of the HGT
+  - ```Ingroup``` is for which is the target of the HGT
   - ```EGP``` is for which taxonomic groups to exclude from calculations
-- In the following example we have proteins from the nematode _Meloidogyne incognita_ and we want to find HGTs from Non Metazoa species to our species. For that we set ```TOI``` to Metazoa and ```EGP``` to the suborder Tylenchida which our species belongs to, to allow for HGTs that may be present also in other Tylenchida species
+- In the following example we have proteins from the nematode _Meloidogyne incognita_ and we want to find HGTs from Non Metazoa species to our species. For that we set ```Ingroup``` to Metazoa and ```EGP``` to the suborder Tylenchida which our species belongs to, to allow for HGTs that may be present also in other Tylenchida species
 
 ```
 ---
-TOI:
+Ingroup:
  33208: Metazoa
 EGP:
  6300: Tylenchida
@@ -35,7 +35,7 @@ percentage_similar_hits: 0.7  # group queries based on this
 # detect, clasify, evaluate
 fastml: true  # Use fasttree instead of IQTree
 node_support: 0  # nodes below that number will collapse
-complex_per_toi: 20   # if H/(H+T) smaller than this then node is considered T
+complex_per_ingroup: 20   # if H/(H+T) smaller than this then node is considered T
 complex_per_hgt: 80   # if H/(H+T) greater than this then node is considered H
 complex_per_node: 90  # if node contains percent number of this category, it is assigned
 
