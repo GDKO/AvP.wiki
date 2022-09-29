@@ -14,9 +14,18 @@ hgt_local_score.py -f [gff_file|bed_file] -a [ai.out] -t [output_dir]/fasttree_t
 |scaffold | start | end | transcript |
 |--|--|--|--|
 
-## Output files
+- The following file will be created inside output dir ```*prox.txt```
 
-HGT string
+## Output file
+- ```*prox.txt```
+  - It is a tsv file with no header with the following format
+
+|result|alignment_file|tree_file|protein_name| HGT string | score |
+|----------|-------------|------|---|--- |---|
+
+The score is between -1 and 1, with -1 meaning a possible contamination or an HGT-rich region and 1 an HGT event
+
+- The HGT string is comprised of the neighboring genes (k_value)
 
 | Letter| Description | 
 |------|-------------|
