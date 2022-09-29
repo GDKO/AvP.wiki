@@ -50,7 +50,7 @@ iq_threads: 4
 
 ```
 ## classification.txt
-- Classification file to further classify the taxonomic ranks. The file ```sample.classificiation_toi_Metazoa.txt``` is provided within depot directory which will be useful for most analyses of Non Metazoa to Metazoa HGTs
+- Classification file to further classify the taxonomic ranks. The file ```sample.classificiation_ingroup_Metazoa.txt``` is provided within depot directory which will be useful for most analyses of Non Metazoa to Metazoa HGTs
 ```
 #rank members
 NM_Eukaryota	Eukaryota;Viridiplantae;Fungi;Oomycota
