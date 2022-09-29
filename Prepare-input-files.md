@@ -1,5 +1,5 @@
 # Prepare Input files
-Decide on the taxonomic group of interest (TOI) and the taxonomic groups to exclude (EGP). For example if we want to find non Metazoan origin of proteins in plant parasitic nematodes of the genus _Meloidogyne_ (suborder Tylenchina taxid=6300) we set TOI to 33208 (Metazoa) and EGP to 6300.
+Decide on the taxonomic Ingroup and the taxonomic groups to exclude (EGP). For example if we want to find non Metazoan origin of proteins in plant parasitic nematodes of the genus _Meloidogyne_ (suborder Tylenchina taxid=6300) we set Ingroup to 33208 (Metazoa) and EGP to 6300.
 1.  Similarity file
 - Using NR
  ```
