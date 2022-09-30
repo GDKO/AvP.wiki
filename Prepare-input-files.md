@@ -3,7 +3,7 @@ Decide on the taxonomic Ingroup and the taxonomic groups to exclude (EGP). For e
 1.  Similarity file
 - Using NR
  ```
-blastp -query [proteins.fa] -db nr -outfmt 6 -seg no -evalue 1e-5 -out [similarity.out]
+blastp -query [proteins.fa] -db nr -outfmt '6 std staxids' -seg no -evalue 1e-5 -out [similarity.out]
  ```
 - Using other databases
 ```
