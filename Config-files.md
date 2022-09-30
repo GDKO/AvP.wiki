@@ -20,9 +20,10 @@ EGP:
 max_threads: 4
 
 # DB path
-blast_db_path: nr    # change to the local blast_db path
-fasta_path: uniprot_sprot.fasta  # change to the local fasta path for sp, ur90, or custom database
+blast_db_path: nr    # blast: change to the local blast_db path
+fasta_path: uniprot_sprot.fasta  # diamond: change to the local fasta path for sp, ur90, or custom database
 mode: sp    # use blast for blast database, use sp for swissprot database, ur90 for uniref90 or custom database
+data_type: AA    # data type DNA, AA
 
 ## Algorithm options
 # prepare
@@ -47,7 +48,6 @@ trimal_options: '-automated1'
 iqmodel: '-mset WAG,LG,JTT -AICc -mrate E,I,G,R'
 ufbootstrap: 1000
 iq_threads: 4
-
 ```
 ## classification.txt
 - Classification file to further classify the taxonomic ranks. The file ```sample.classificiation_ingroup_Metazoa.txt``` is provided within depot directory which will be useful for most analyses of Non Metazoa to Metazoa HGTs
