@@ -11,7 +11,7 @@ gunzip *.gz
 3. Run diamond
 
 ```
-diamond blastp -q caenorhabditis.*protein.fa -d ~/DB/uniprot_sprot.fasta.dmnd --evalue 1e-5 --max-target-seqs 500 --out cel_swissprot.out --outfmt 6 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore staxids
+diamond blastp -q caenorhabditis*protein.fa -d ~/DB/uniprot_sprot.fasta.dmnd --evalue 1e-5 --max-target-seqs 500 --out cel_swissprot.out --outfmt 6 qseqid sseqid pident length mismatch gapopen qstart qend sstart send evalue bitscore staxids
 ```
 4. Create ```groups.yaml``` file
 
