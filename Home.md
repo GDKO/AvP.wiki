@@ -3,7 +3,7 @@ Welcome to the AvP wiki!
 * [Setting up](https://github.com/GDKO/AvP/wiki/Setting-up)
   * [Create environment with conda](https://github.com/GDKO/AvP/wiki/Setting-up#Create-environment-with-conda)
   * [Download and format the database](https://github.com/GDKO/AvP/wiki/Setting-up#Databases)
-* [Tutorial](https://github.com/GDKO/AvP/wiki/Tutorial)
+* [Usage](https://github.com/GDKO/AvP/wiki/usage)
   * [Prepare input files](https://github.com/GDKO/AvP/wiki/Prepare-input-files)
   * [AvP prepare](https://github.com/GDKO/AvP/wiki/AvP-prepare) - Extract the candidates, prepare the groups, and perform MSA
   * [AvP detect](https://github.com/GDKO/AvP/wiki/AvP-detect) - Perform tree inference and detect HGT candidates
