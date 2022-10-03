@@ -80,3 +80,28 @@ iq_threads: 4
 ```
 ~/software/AvP/avp detect -i cel_avp/mafftgroups/ -o cel_avp/ -g cel_avp/groups.tsv -t cel_avp/tmp/taxonomy_nexus.txt -c config.yaml
 ```
+
+## Downstream analyses
+1. Run AvP classify
+
+```
+~/software/AvP/avp classify -i cel_avp/fasttree_nexus/ -o cel_avp/ -t cel_avp/fasttree_tree_results.txt -f ~/software/AvP/depot/sample.classification_ingroup_Metazoa.txt -c config.yaml
+```
+
+2. Run AvP evaluate
+
+```
+~/software/AvP/avp evaluate -i cel_avp/mafftgroups/ -o cel_avp/ -t cel_avp/fasttree_tree_results.txt -c config.yaml
+```
+
+3. Calculate hgt local score
+- Format gff3 according to the format described [here](https://github.com/GDKO/AvP/wiki/AvP-hgt-local-score) 
+
+```
+grep -P "WormBase\tmRNA" caenorhabditis*gff3 | perl -ane '@p=split(/;/,$F[8]); @d=split(/\./,$p[0]); $d[0]=~s/Transcript://; $F[8]="$d[0].$d[1];$p[1]"; $l=join("\t",@F); print "$l\n";' > caenorhabditis_mRNA.gff3
+```
+- Run hgt local score
+
+```
+~/software/AvP/aux_scripts/hgt_local_score.py -f caenorhabditis_mRNA.gff3 -a cel_swissprot.out_ai.out -t cel_avp/fasttree_tree_results.txt -m 0
+```
