@@ -13,7 +13,7 @@ EGP:
  6300: Tylenchida
 ```
 ## config.yaml
-- The config yaml file should be filled with the database paths. The file also contains parameters that can be changed.
+- The config yaml file should be filled with the database full path. The file also contains parameters that can be changed.
 
 ```
 ---
