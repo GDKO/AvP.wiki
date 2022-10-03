@@ -27,7 +27,7 @@ EGP:
 ```
 ~/software/AvP/aux_scripts/calculate_ai.py -i cel_swissprot.out -x groups.yaml
 ```
-6. For this tutorial we want to detect HGTs having AI or AHS above 0
+6. By default, AvP selects proteins based only on AI. For this tutorial we want to detect HGTs having AI or AHS above 0
 
 ```
 awk '$4>0 || $7>0' cel_swissprot.out_ai.out >  cel_swissprot.out_AIg0_AHSg0.out
