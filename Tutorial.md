@@ -70,4 +70,13 @@ iqmodel: '-mset WAG,LG,JTT -AICc -mrate E,I,G,R'
 ufbootstrap: 1000
 iq_threads: 4
 ```
-1. Run AvP prepare
+2. Run AvP prepare
+
+```
+~/software/AvP/avp prepare -a cel_swissprot.out_AIg0_AHSg0.out -o cel_avp -f caenorhabditis.*protein.fa -b cel_swissprot.out -x groups.yaml -c config.yaml
+```
+3. Run AvP detect
+
+```
+~/software/AvP/avp detect -i cel_avp/mafftgroups/ -o cel_avp/ -g cel_avp/groups.tsv -t cel_avp/tmp/taxonomy_nexus.txt -c config.yaml
+```
