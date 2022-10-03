@@ -9,3 +9,4 @@
     * [AvP classify](https://github.com/GDKO/AvP/wiki/AvP-classify)
     * [AvP evaluate](https://github.com/GDKO/AvP/wiki/AvP-evaluate)
     * [hgt local score](https://github.com/GDKO/AvP/wiki/AvP-hgt-local-score)
+* [Tutorial](https://github.com/GDKO/AvP/wiki/tutorial)
