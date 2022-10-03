@@ -71,7 +71,7 @@ iq_threads: 4
 2. Run AvP prepare
 
 ```
-~/software/AvP/avp prepare -a cel_swissprot.out_AIg0_AHSg0.out -o cel_avp -f caenorhabditis*protein.fa -b cel_swissprot.out -x groups.yaml -c config.yaml
+~/software/AvP/avp prepare -a cel_swissprot.out_ai.out -o cel_avp -f caenorhabditis*protein.fa -b cel_swissprot.out -x groups.yaml -c config.yaml
 ```
 3. Run AvP detect
 
@@ -98,7 +98,7 @@ iq_threads: 4
 ```
 grep -P "WormBase\tmRNA" caenorhabditis*gff3 | perl -ane '@p=split(/;/,$F[8]); @d=split(/\./,$p[0]); $d[0]=~s/Transcript://; $F[8]="$d[0].$d[1];$p[1]"; $l=join("\t",@F); print "$l\n";' > caenorhabditis_mRNA.gff3
 ```
-- Run hgt local score. We will use the original ```*.ai.out```
+- Run hgt local score.
 
 ```
 ~/software/AvP/aux_scripts/hgt_local_score.py -f caenorhabditis_mRNA.gff3 -a cel_swissprot.out_ai.out -t cel_avp/fasttree_tree_results.txt -m 0
