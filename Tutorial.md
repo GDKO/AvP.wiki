@@ -34,7 +34,7 @@ awk '$4>0 || $7>0' cel_swissprot.out_ai.out >  cel_swissprot.out_AIg0_AHSg0.out
 ```
 
 ## Run AvP
-1. Create ```config.yaml``` file. To select all genes present in ```cel_swissprot.out_AIg0_AHSg0.out``` we set ```ai_cutoff= -500```
+1. Create ```config.yaml``` file. To select all genes present in ```cel_swissprot.out_AIg0_AHSg0.out``` we set ```ai_cutoff= -500``` and we point to the db ```fasta_path: ~/DB/uniprot_sprot.fasta```
 
 ```
 ---
