@@ -1,4 +1,4 @@
-# Tutorial
+# Usage
 * [Prepare input files](https://github.com/GDKO/AvP/wiki/Prepare-input-files)
 * [AvP prepare](https://github.com/GDKO/AvP/wiki/AvP-prepare) - Extract the candidates, prepare the groups, and perform MSA
 * [AvP detect](https://github.com/GDKO/AvP/wiki/AvP-detect) - Perform tree inference and detect HGT candidates
