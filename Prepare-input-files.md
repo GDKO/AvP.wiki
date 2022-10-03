@@ -16,7 +16,7 @@ diamond blastp -q [proteins.fa] -d [db.fasta.dmnd] --evalue 1e-5 --max-target-se
 ```
 calculate_ai.py -i [similarity.out] -x groups.yaml
 ```
-- else, use [Alienness](http://alienness.sophia.inra.fr/) webserver (the file needed is called ```*_Alieness_FEATURES.xls```) (**only works for NR**)
+- ~else, use [Alienness](http://alienness.sophia.inra.fr/) webserver (the file needed is called ```*_Alieness_FEATURES.xls```) (**only works for NR**)~ (**ongoing**)
 4. Create ```config.yaml``` file (a sample file can be found under ```AvP/depot/```)
 - See [config.yaml](https://github.com/GDKO/AvP/wiki/Config-files#configyaml)
 
