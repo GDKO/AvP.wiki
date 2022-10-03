@@ -3,9 +3,9 @@
   * [Download and format the database](https://github.com/GDKO/AvP/wiki/Setting-up#Databases)
 * [Usage](https://github.com/GDKO/AvP/wiki/usage)
   * [Prepare input files](https://github.com/GDKO/AvP/wiki/Prepare-input-files)
-  * [AvP prepare](https://github.com/GDKO/AvP/wiki/AvP-prepare) - Extract the candidates, prepare the groups, and perform MSA
-  * [AvP detect](https://github.com/GDKO/AvP/wiki/AvP-detect) - Perform tree inference and detect HGT candidates
+  * [AvP prepare](https://github.com/GDKO/AvP/wiki/AvP-prepare)
+  * [AvP detect](https://github.com/GDKO/AvP/wiki/AvP-detect)
   * [Downstream analyses](https://github.com/GDKO/AvP/wiki/downstream-analyses)
-    * [AvP classify](https://github.com/GDKO/AvP/wiki/AvP-classify) - Classify genes in specific taxonomic categories
-    * [AvP evaluate](https://github.com/GDKO/AvP/wiki/AvP-evaluate) - Evaluate alternative topology
-    * [hgt local score](https://github.com/GDKO/AvP/wiki/AvP-hgt-local-score) - Calculate a score to identify possible contaminants
+    * [AvP classify](https://github.com/GDKO/AvP/wiki/AvP-classify)
+    * [AvP evaluate](https://github.com/GDKO/AvP/wiki/AvP-evaluate)
+    * [hgt local score](https://github.com/GDKO/AvP/wiki/AvP-hgt-local-score)
