@@ -27,14 +27,9 @@ EGP:
 ```
 ~/software/AvP/aux_scripts/calculate_ai.py -i cel_swissprot.out -x groups.yaml
 ```
-6. By default, AvP selects proteins based only on AI. For this tutorial we want to detect HGTs in proteins having AI or AHS above 0
-
-```
-awk '$4>0 || $7>0' cel_swissprot.out_ai.out >  cel_swissprot.out_AIg0_AHSg0.out
-```
 
 ## Run AvP
-1. Create ```config.yaml``` file. To select all genes present in ```cel_swissprot.out_AIg0_AHSg0.out``` we set ```ai_cutoff= -500``` and we point to the db ```fasta_path: ~/DB/uniprot_sprot.fasta```
+1. Create ```config.yaml``` file. We point to the db ```fasta_path: /home/DB/uniprot_sprot.fasta```
 
 ```
 ---
@@ -48,7 +43,10 @@ data_type: AA    # data type DNA, AA
 
 ## Algorithm options
 # prepare
-ai_cutoff: -500
+ai_cutoff: 0
+ahs_cutoff: 0
+outg_pct_cutoff: 80
+selection: "ai or ahs" # select sequences based on which metrics, another example "(ai or ahs) and outg_pct"
 percent_identity: 100   # select hits equal or below this number
 cutoffextend: 20    # when ingroup hit is found, we take this hit + n hits
 trimal: false
