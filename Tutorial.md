@@ -29,8 +29,7 @@ EGP:
 ```
 
 ## Run AvP
-1. Create ```config.yaml``` file. We point to the db ```fasta_path: /home/DB/uniprot_sprot.fasta```
-
+1. Create ```config.yaml``` file. We point to the db ```fasta_path: /home/DB/uniprot_sprot.fasta```. We want to select genes having either AI above 10 or AHS above 0, and outg_pct above 80 so we set ```ai_cutoff: 10``` and selection from the default ```"ai or ahs"``` to  ```"(ai or ahs) and outg_pct"```. 
 ```
 ---
 max_threads: 4
@@ -43,10 +42,10 @@ data_type: AA    # data type DNA, AA
 
 ## Algorithm options
 # prepare
-ai_cutoff: 0
+ai_cutoff: 10
 ahs_cutoff: 0
 outg_pct_cutoff: 80
-selection: "ai or ahs" # select sequences based on which metrics, another example "(ai or ahs) and outg_pct"
+selection: "(ai or ahs) and outg_pct" # select sequences based on which metrics, another example "(ai or ahs) and outg_pct"
 percent_identity: 100   # select hits equal or below this number
 cutoffextend: 20    # when ingroup hit is found, we take this hit + n hits
 trimal: false
