@@ -73,7 +73,7 @@ iq_threads: 4
 2. Run AvP prepare
 
 ```
-~/software/AvP/avp prepare -a cel_swissprot.out_AIg0_AHSg0.out -o cel_avp -f caenorhabditis.*protein.fa -b cel_swissprot.out -x groups.yaml -c config.yaml
+~/software/AvP/avp prepare -a cel_swissprot.out_AIg0_AHSg0.out -o cel_avp -f caenorhabditis*protein.fa -b cel_swissprot.out -x groups.yaml -c config.yaml
 ```
 3. Run AvP detect
 
