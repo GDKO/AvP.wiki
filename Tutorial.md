@@ -42,7 +42,7 @@ max_threads: 4
 
 # DB path
 blast_db_path: nr    # blast: change to the local blast_db path
-fasta_path: ~/DB/uniprot_sprot.fasta  # diamond: change to the local fasta path for sp, ur90, or custom database
+fasta_path: /home/DB/uniprot_sprot.fasta  # diamond: change to the local fasta path for sp, ur90, or custom database
 mode: sp    # use blast for blast database, use sp for swissprot database, ur90 for uniref90 or custom database
 data_type: AA    # data type DNA, AA
 
