@@ -23,16 +23,16 @@ calculate_ai.py -i [similarity.out] -x groups.yaml
 ## Output of calculate_ai
 ```calculate_ai.py``` produces the tab-delimited file ```*_ai.out```.
 
-| Column| Description | 
-|------|-------------|
+| Column| Description | Article |
+|------|-------------|-----|
 | 1  | Gene Name |
 | 2  | Best Donor String| 
 | 3  | Best Ingroup String     | 
-| 4  | Alien Index (AI)        |
-| 5  | HGT index        |
+| 4  | Alien Index (AI)        | [Gladyshev  et al., 2008](https://www.science.org/doi/10.1126/science.1156407) |
+| 5  | HGT index        | [Boschetti et al., 2012](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1003035) |
 | 6  | Number of blast hits |
 | 7  | AHS score |
-| 8  | outg_pct |
+| 8  | outg_pct | [Li et al., 2022](https://www.sciencedirect.com/science/article/abs/pii/S009286742200719X) |
 
 Columns 3 and 4 contain a string with multiple information for the best donor and ingroup hit delimited by ```:```
 ```
