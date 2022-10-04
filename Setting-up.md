@@ -67,5 +67,5 @@ acc2taxid.py -i [custom DB] -m uniref > db.taxids
 diamond makedb --in [custom DB]  --taxonmap db.taxids --db db.fasta.dmnd --taxonnodes taxdump/nodes.dmp --taxonnames taxdump/names.dmp
 ```
 
-## **__Experimental__** ```data_type= DNA``` option
-This option inside the [file]((https://github.com/GDKO/AvP/wiki/Config-files#configyaml) ```config.yaml``` has been only tested with simulated datasets so please report if there are any issues. ```blastn``` should work for ncbi databases (e.g nt) and for custom databases see [here](https://www.ncbi.nlm.nih.gov/books/NBK569841/).
+## *Experimental* ```data_type= DNA``` option
+This option inside the [file](https://github.com/GDKO/AvP/wiki/Config-files#configyaml) ```config.yaml``` has been only tested with simulated datasets so please report if there are any issues. ```blastn``` should work for ncbi databases (e.g nt) and for custom databases see [here](https://www.ncbi.nlm.nih.gov/books/NBK569841/).
