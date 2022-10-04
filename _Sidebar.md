@@ -2,6 +2,7 @@
 * [Setting up](https://github.com/GDKO/AvP/wiki/Setting-up)
   * [Create environment with conda](https://github.com/GDKO/AvP/wiki/Setting-up#Create-environment-with-conda)
   * [Download and format the database](https://github.com/GDKO/AvP/wiki/Setting-up#Databases)
+  * [Config files](https://github.com/GDKO/AvP/wiki/Config-files)
 * [Usage](https://github.com/GDKO/AvP/wiki/usage)
   * [Prepare input files](https://github.com/GDKO/AvP/wiki/Prepare-input-files)
   * [AvP prepare](https://github.com/GDKO/AvP/wiki/AvP-prepare)
