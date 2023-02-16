@@ -61,3 +61,12 @@ Prokaryota	Bacteria;Archaea
 Viriods	Viroids
 Viruses	Viruses
 ```
+
+**[!]** If the analysis does not use Metazoa as ingroup you have to change the classification file to include the Metazoa rank as shown below
+```
+#rank members
+Eukaryota	Eukaryota;Viridiplantae;Fungi;Oomycota;Metazoa
+Prokaryota	Bacteria;Archaea
+Viriods	Viroids
+Viruses	Viruses
+```
