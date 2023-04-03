@@ -13,12 +13,14 @@ conda create --name avp python=3
 conda activate avp
 
 # Install Programs
-conda install -c bioconda mafft blast=2.9.0 trimal fasttree iqtree diamond
+conda install -c bioconda mafft blast=2.9.0 trimal fasttree iqtree
 
 # Install Python libraries
 pip install numpy networkx pyyaml ete3 six biopython docopt pybedtools
 ```
-**[!]** Sometimes conda installs an old version of diamond v0.9.xx, if this happens remove diamond from conda and get the [binary](https://github.com/bbuchfink/diamond).
+
+**[!]** If you want to use diamond, download the latest version from [here](https://github.com/bbuchfink/diamond/). Avoid installing with conda since sometimes it installs a very old version.
+ 
 
 **[!]** The first time you run the program it will create a database for nodes and names from the NCBI
 
