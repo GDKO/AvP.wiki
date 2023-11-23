@@ -29,6 +29,8 @@ We recommend using BLAST with NR and Diamond with other databases.
 ## NR
 A copy of NR should be present in the system. See here on [how to download NR](https://www.ncbi.nlm.nih.gov/books/NBK537770/).
 
+If you want to use diamond with nr see ([#11](https://github.com/GDKO/AvP/issues/11#issuecomment-1823443844)) (thanks to [@bshrestha0](https://github.com/bshrestha0))
+
 ## Other databases
 - Install diamond from (https://github.com/bbuchfink/diamond/releases)
 - Download [taxdump](https://ftp.ncbi.nlm.nih.gov/pub/taxonomy/) from NCBI 
