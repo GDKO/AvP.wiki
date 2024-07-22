@@ -1,4 +1,4 @@
-[**Optional**] If you obtained the annotation with [MetaEuk](https://github.com/soedinglab/metaeuk) you need to rename your output files with ```metaeuk_rename.py```
+- [**Optional**] If you obtained the annotation with [MetaEuk](https://github.com/soedinglab/metaeuk) you need to rename your output files with ```metaeuk_rename.py```
 
 # Prepare Input files
 Decide on the taxonomic Ingroup and the taxonomic groups to exclude (EGP). For example if we want to find non Metazoan origin of proteins in plant parasitic nematodes of the genus _Meloidogyne_ (suborder Tylenchina taxid=6300) we set Ingroup to 33208 (Metazoa) and EGP to 6300.
