@@ -13,8 +13,9 @@ Viruses	Viruses
 ```
 2. Run the avp classify command
 ```
-avp classify -i [output_dir]/fasttree_nexus/ -t [output_dir]/fasttree_tree_results.txt -f [classification.txt] -c config.yaml -o [output_dir]
+avp classify -i [output_dir]/fasttree_nexus/ -t [output_dir]/fasttree_tree_results.txt -f [classification.txt] -c config.yaml -o [output_dir] (-a [ai.out])
 ```
+- [**Optional**] If the ```ai.out``` is provided the Ingroup classification will contain the excluded queries as well.
 - The following folders will be created inside output dir
   - ```classification``` Inside the folder are folders based on the classification file. Each folder contains the nexus for each gene classfied as such.
 - The following file will be created inside output dir
